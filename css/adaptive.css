@@ -1,0 +1,755 @@
+@media (max-width: 1500px) {
+    .services__list {
+        display: none;
+    }
+
+    .services__list.services__list--adaptive {
+        display: flex;
+        max-width: 1080px;
+    }
+
+    .services__main-btn {
+        width: 1080px;
+        margin: 0 auto;
+        display: block;
+    }
+}
+
+@media (max-width: 1455px) {
+    .memberships__wrapper {
+        flex-direction: column;
+    }
+
+    .memberships__content {
+        margin-bottom: 30px;
+        padding-bottom: 30px;
+    }
+
+    .memberships__img {
+        display: flex;
+        justify-content: end;
+    }
+    
+}
+
+@media (max-width: 1375px) {
+    .price__back {
+        display: none;
+    }
+
+    .team__list {
+        max-width: 1020px;
+    }
+
+    .before-after__list {
+        max-width: 885px;
+    }
+
+    .main-header .right {
+        display: none !important;
+    }
+
+    .main-header .btn.btn--header {
+        display: block;
+        margin-left: 30px;
+    }
+
+    .main-header .btn.btn--burger {
+        display: block;
+    }
+
+    .intro {
+        padding-top: 140px;
+    }
+
+    .main-header,
+    .intro {
+        --intro-content-width: 600px;
+        --intro-title-size: 4.44rem;
+    }
+
+    .main-about__btn {
+        float: right;
+    }
+
+    .main-about__text {
+        margin-bottom: 50px;
+    }
+
+    .main-about__phase {
+        padding-left: 170px;
+        margin-bottom: 120px;
+        font-size: 1.6rem;
+    }
+
+    .main-about__wrapper {
+        background-position: left bottom;
+        background-size: 520px;
+        padding-left: 100px;
+    }
+
+    .main-about__content {
+        z-index: 10;
+        padding-left: 250px;
+    }
+
+    .main-about__title {
+        font-size: 3.33rem;
+        width: 500px;
+    }
+
+    .main-about__img {
+        position: absolute;
+
+        bottom: 0;
+        left: 10px;
+        margin-right: 0;
+    }
+
+    .main-about__img img {
+        width: 500px;
+    }
+
+    .contacts__content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contacts__text {
+        order: 1;
+    }
+
+    .contacts__icons {
+        margin-bottom: 20px;
+    }
+
+    .contacts__map {
+        order: 2;
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+
+    .contacts__btns {
+        display: none;
+    }
+
+    .contacts__btns.contacts__btns--adaptive {
+        display: flex;
+    }
+
+    .contacts__btns.contacts__btns--adaptive .contacts__btn {
+        width: 320px;
+        margin-bottom: 20px;
+    }
+
+    .contacts__btns.contacts__btns--adaptive .contacts__btn:last-child {
+        margin-bottom: 0;
+    }
+    
+    .vipclinic__title {
+        display: none;
+    }
+
+    .vipclinic__title.vipclinic__title--adaptive {
+        display: block !important;
+        padding-left: 10px;
+    }
+
+    .promotions__list {
+        max-width: 640px;
+    }
+
+    .promotions__text {
+        max-width: 640px;
+    }
+
+    .price__list {
+        max-width: 895px;
+    }
+}
+
+@media (max-width: 1115px) {
+    .services__list.services__list--adaptive {
+        max-width: 720px;
+    }
+
+    .services__main-btn {
+        width: 720px;
+    }
+}
+
+@media (max-width: 1050px) {
+    .main-about__content {
+        position: relative;
+    }
+    
+    .main-about__text {
+        margin-bottom: 100px;
+    }
+
+    .main-about__phase {
+        margin-bottom: 270px;
+    }
+
+    .intro__wrapper {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .intro {
+        padding: 55px 10px 40px;
+    }
+
+    .intro__content {
+        padding-left: 30px;
+    }
+
+    .intro__btn.btn--upper {
+        max-width: max-content;
+        padding-inline: 10px;
+    }
+
+    .intro___text {
+        margin-bottom: 30px;
+    }
+
+    .intro__img {
+        width: 100%;
+        justify-content: flex-end;
+    }
+
+    .intro__img img {
+        width: min(100%, calc(var(--intro-photo-width) * 1.05));
+    }
+
+    .main-about__btn {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+    }
+
+    .team__list {
+        max-width: 675px;
+    }
+
+}
+
+@media (max-width: 900px) {
+    html {
+        font-size: 15px;
+    }
+
+    .intro__content {
+        max-width: 540px;
+    }
+
+    .intro__title--right {
+        margin-bottom: 50px;
+    }
+
+    .main-about__title {
+        width: 400px;
+    }
+
+    .servises__btns {
+        flex-direction: column;
+        align-items: start;
+        padding-left: 40px;
+        margin-bottom: 15px;
+    }
+
+    .section-title {
+        padding-left: 0;
+        margin: 0 auto;
+        margin-bottom: 30px;
+    }
+
+    .section-title::before,
+    .section-title::after {
+        width: 70px;
+    }
+
+    .section-title::before {
+        left: -86px;
+    }
+
+    .section-title::after {
+        right: -86px;
+    }
+
+    .btn.btn--low {
+        padding: 10px 15px;
+    }
+
+    .main-about__btn {
+        padding: 11px 7px !important;
+        max-width: max-content;
+    }
+
+    .main-about__content {
+        padding-left: 0;
+    }
+
+    .main-about__wrapper {
+        justify-content: end;
+    }
+
+    .main-about__text p {
+        width: 310px;
+    }
+
+    .memberships__content {
+        background-size: 480px 100%;
+        width: 480px;
+    }
+
+    .memberships__content p {
+        font-size: 1.4rem;
+        width: 450px;
+        padding-top: 20px;
+        padding-left: 45px;
+    }
+
+    .before-after__list {
+        max-width: 705px;
+    }
+
+    .before-after__item .item__img img {
+        width: 330px;
+    }
+
+    .before-after__item .item__img {
+        width: 330px;
+    }
+
+    .price__list {
+        max-width: 695px;
+    }
+
+    .price__item {
+        width: 330px;
+        height: 470px;
+    }
+
+    .price__doc {
+        width: 330px;
+    }
+}
+
+
+@media (max-width: 800px) {
+    html {
+        font-size: 13px;
+    }
+
+    .price {
+        padding-top: 50px;
+    }
+
+    .panel {
+        padding: 5px 20px;
+    }
+
+    .panel .logo img {
+        width: 85px;
+    }
+
+    .btn.btn--close img,
+    .btn.btn--burger img {
+        width: 20px;
+    }
+
+    .intro__content {
+        max-width: 470px;
+    }
+
+    .services .item {
+        width: 300px;
+        height: 300px;
+    }
+
+    .services__list.services__list--adaptive {
+        max-width: 600px;
+    }
+
+    .services__main-btn {
+        width: 600px;
+    }
+
+    .before-after__btn,
+    .vipclinic__btn {
+        width: 330px;
+        padding: 10px 0 !important;
+    }
+
+    .icon img {
+        width: 31px;
+        height: auto;
+    }
+
+    .contacts__logo {
+        justify-content: start;
+    }
+
+    .contacts__logo img {
+        width: 150px;
+        height: auto;
+    }
+
+    .main-about__title {
+        width: 340px;
+    }
+
+    .main-about__text p {
+        width: 300px;
+    }
+
+    .memberships__content {
+        background-size: 420px 100%;
+        width: 420px;
+    }
+
+    .memberships__content p {
+        width: 370px;
+    }
+
+    .license__list {
+        padding: 0 35px;
+    }
+
+    .license {
+        width: 210px;
+        height: 300px;
+    }
+
+    .modal-open-window-main {
+        padding: 20px;
+        padding-top: 50px;
+    }
+
+    .modal-close-icon {
+        width: 30px;
+        height: 30px;
+
+        top: 10px;
+        right: 10px;
+    }
+
+    .modal-close-icon img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .modal-open-arrow {
+        width: 30px;
+        height: 30px;
+        background-size: 15px;
+    }
+}
+
+@media (max-width: 750px) {
+    .before-after__list {
+        max-width: 340px;
+    }
+
+    .price__list {
+        max-width: 330px;
+    }
+}
+
+@media (max-width: 700px) {
+    html {
+        font-size: 12px;
+    }
+
+    .main-about__img img{
+        width: 400px;
+    }
+
+    .main-about__wrapper {
+        background-size: 420px;
+    }
+
+    .main-about__text p {
+        width: 265px;
+    }
+
+    .contacts__map {
+        display: none;
+    }
+
+    .contacts__map.contacts__map--adaptive {
+        display: block;
+    }
+
+    .memberships__img img {
+        max-width: 100%;
+    }
+
+    .team__item .item__img {
+        height: 240px;
+        width: 198px;
+    }
+
+    .team__item .item__img img {
+        width: 198px;
+    }
+
+    .team__list {
+        max-width: 435px;
+        height: 510px;
+    }
+
+
+    .team__item {
+        height: 504px;
+        width: 200px;
+    }
+
+    .team__item .item__prof,
+    .team__item .item__name {
+        padding-left: 15px;
+    }
+
+    .team__item .item__btn {
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        border: none;
+        border-top: 0.5px solid #000;
+        text-align: center;
+    }
+
+    .intro__content {
+        max-width: 440px;
+    }
+
+    .services .item {
+        width: 225px;
+        height: 225px;
+        padding: 8px;
+    }
+
+    .services .item__btn {
+        right: 5px;
+        bottom: 5px;
+    }
+
+    .services .item__title {
+        font-size: 1.3rem;
+    }
+
+    .services__list.services__list--adaptive {
+        max-width: 450px;
+    }
+
+    .services__main-btn {
+        width: 450px;
+    }
+
+    .promotions__list {
+        max-width: 450px;
+    }
+
+    .promotions__item {
+        width: 450px;
+    }
+
+    .promotions__item img {
+        width: 450px;
+    }
+
+    .promotions__text {
+        width: 450px;
+    }
+}
+
+@media (max-width: 600px) {
+    .vipclinic__title {
+        font-size: 2rem;
+    }
+
+    .main-about__img img{
+        width: 400px;
+        position: relative;
+        left: -70px;
+    }
+
+    .main-about__text p {
+        width: 265px;
+    }
+
+    .main-about__wrapper {
+        padding-left: 0;
+    }
+
+    .main-about__content {
+        padding-left: 5px;
+    }
+
+    .intro__wrapper {
+        --intro-photo-width: 300px;
+    }
+
+    .intro__btn.btn--upper {
+        padding-inline: 7px;
+    }
+
+    .intro__title {
+        --intro-title-size: clamp(2.4rem, 13vw, 3.8rem);
+    }
+
+    .intro___text {
+        font-size: 1.3rem;
+    }
+
+    .panel .logo {
+        margin-right: 15px;
+    }
+}
+
+@media (max-width: 500px) {
+    .panel {
+        padding: 5px 10px;
+    }
+
+    .intro__content {
+        padding-left: 0;
+    }
+
+    .intro__img img {
+        position: relative;
+        right: -50px;
+    }
+
+    .btn.btn--header {
+        margin-left: 15px !important;
+    }
+
+    .main-about__img img {
+        width: 300px;
+    }
+
+    .main-about__title {
+        width: 360px;
+    }
+
+    .main-about__title.main-about__title--right {
+        padding-right: 45px;
+    }
+
+    .main-about__text p {
+        width: 250px;
+    }
+
+    .main-about__wrapper {
+        background-size: 80%;
+        justify-content: end;
+    }
+
+    .main-about__phase {
+        margin-bottom: 200px;
+        font-size: 1.4rem;
+        padding-left: 150px;
+    }
+
+    .services .item {
+        width: 50%;
+        height: 200px;
+        overflow: hidden;
+    }
+
+    .services__list.services__list--adaptive {
+        max-width: 100%;
+    }
+
+    .services__main-btn {
+        width: 330px;
+        padding: 10px 0 !important;
+    }
+
+    .services .item__title {
+        font-size: 1.2rem;
+    }
+
+    .main-about__content {
+        max-width: 100%;
+    }
+
+    .section-title::before,
+    .section-title::after {
+        width: 35px;
+    }
+
+    .section-title::before {
+        left: -51px;
+    }
+
+    .section-title::after {
+        right: -51px;
+    }
+
+    .team__item {
+        width: 150px;
+        height: 510px;
+    }
+
+    .team__list {
+        max-width: 335px;
+        height: 520px;
+    }
+
+    .team__item .item__img {
+        width: 148px;
+    }
+
+    .team__item .item__img img {
+        width: 148px;
+    }
+
+    .memberships__content {
+        background-size: 350px 100%;
+        width: 350px;
+    }
+
+    .memberships__content p {
+        width: 320px;
+        padding-left: 20px;
+    }
+
+    .promotions__list {
+        max-width: 330px;
+    }
+
+    .promotions__item {
+        width: 330px;
+    }
+
+    .promotions__item img {
+        width: 330px;
+    }
+
+    .promotions__text {
+        width: 330px;
+    }
+}
+
+@media (max-width: 425px) {
+    .services .item__title {
+        font-size: 1.1rem;
+        margin-bottom: 20px;
+    }
+
+    .services .item__text {
+        font-size: 0.9rem;
+        margin-bottom: 0;
+    }
+
+    .contacts__map.contacts__map--adaptive {
+        display: none;
+    }
+
+    .contacts__map.contacts__map--adaptive--2 {
+        display: block;
+    }
+}
