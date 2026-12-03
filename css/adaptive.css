@@ -135,6 +135,7 @@
 
     .contacts__btns.contacts__btns--adaptive {
         display: flex;
+        width: 100%;
     }
 
     .contacts__btns.contacts__btns--adaptive .contacts__btn {
@@ -193,19 +194,18 @@
 
     .intro__wrapper {
         flex-direction: column;
-        align-items: flex-start;
+        align-items: stretch;
     }
 
     .intro {
-        padding: 55px 10px 40px;
+        padding: 115px var(--intro-side-padding) 40px;
     }
 
     .intro__content {
-        padding-left: 30px;
+        max-width: none;
     }
 
     .intro__btn.btn--upper {
-        max-width: max-content;
         padding-inline: 10px;
     }
 
@@ -215,11 +215,6 @@
 
     .intro__img {
         width: 100%;
-        justify-content: flex-end;
-    }
-
-    .intro__img img {
-        width: min(100%, calc(var(--intro-photo-width) * 1.05));
     }
 
     .main-about__btn {
@@ -237,10 +232,6 @@
 @media (max-width: 900px) {
     html {
         font-size: 15px;
-    }
-
-    .intro__content {
-        max-width: 540px;
     }
 
     .intro__title--right {
@@ -359,8 +350,8 @@
         width: 20px;
     }
 
-    .intro__content {
-        max-width: 470px;
+    .intro {
+        padding-top: 80px;
     }
 
     .services .item {
@@ -482,6 +473,11 @@
         display: block;
     }
 
+    .contacts__map,
+    .contacts__map img {
+        max-width: 100%;
+    }
+
     .memberships__img img {
         max-width: 100%;
     }
@@ -518,10 +514,6 @@
         border: none;
         border-top: 0.5px solid #000;
         text-align: center;
-    }
-
-    .intro__content {
-        max-width: 440px;
     }
 
     .services .item {
@@ -587,10 +579,6 @@
         padding-left: 5px;
     }
 
-    .intro__wrapper {
-        --intro-photo-width: 300px;
-    }
-
     .intro__btn.btn--upper {
         padding-inline: 7px;
     }
@@ -613,15 +601,6 @@
         padding: 5px 10px;
     }
 
-    .intro__content {
-        padding-left: 0;
-    }
-
-    .intro__img img {
-        position: relative;
-        right: -50px;
-    }
-
     .btn.btn--header {
         margin-left: 15px !important;
     }
@@ -631,7 +610,7 @@
     }
 
     .main-about__title {
-        width: 360px;
+        width: min(360px, calc(100vw - 30px));
     }
 
     .main-about__title.main-about__title--right {
@@ -663,8 +642,8 @@
         max-width: 100%;
     }
 
-    .services__main-btn {
-        width: 330px;
+    .services__main-btn.btn--upper {
+        width: min(330px, calc(100% - 20px));
         padding: 10px 0 !important;
     }
 
@@ -730,7 +709,26 @@
     }
 
     .promotions__text {
-        width: 330px;
+        width: min(330px, 100%);
+    }
+}
+
+@media (max-width: 360px) {
+    .panel .logo {
+        margin-right: 10px;
+    }
+
+    .main-header .panel .btn--low {
+        padding-inline: 9px;
+        white-space: nowrap;
+    }
+
+    .main-header .panel .btn--header {
+        margin-left: 10px !important;
+    }
+
+    .main-about {
+        padding-inline: 10px;
     }
 }
 
